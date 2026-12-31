@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="NEXORA RUN - A World of Your Own">
+<title>NEXORA RUN</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div id="loadingScreen">
+  <h1>NEXORA <span>RUN</span></h1>
+  <div class="loading-track"><div id="progress"></div></div>
+  <p id="loadingText">BUILDING YOUR WORLD...</p>
+</div>
+
+<div id="gameContainer"></div>
+
+<div id="mainMenu" class="screen">
+  <div class="menu-content">
+    <h1>NEXORA <span>RUN</span></h1>
+    <p>A WORLD OF YOUR OWN</p>
+    <button id="playBtn" class="primary">PLAY GAME</button>
+    <button id="garageBtn">MY GARAGE</button>
+    <button id="characterBtn">CHARACTER</button>
+    <button id="settingsBtn">SETTINGS</button>
+    <small>EXPLORE • DRIVE • CUSTOMIZE • CONQUER</small>
+  </div>
+</div>
+
+<div id="gameHUD" class="hidden">
+  <div class="topbar">
+    <b>NEXORA <span>RUN</span></b>
+    <div>₹ <span id="money">1000</span></div>
+    <button id="pauseBtn">Ⅱ</button>
+  </div>
+
+  <div class="mission">
+    <b>FREE ROAM</b>
+    <p>Explore your world!</p>
+  </div>
+
+  <div class="speed">
+    <strong id="speed">0</strong>
+    <small>KM/H</small>
+  </div>
+
+  <div class="controls">
+    <div>
+      <button data-control="left">◀</button>
+      <button data-control="right">▶</button>
+    </div>
+    <div>
+      <button data-control="brake">BRAKE</button>
+      <button data-control="gas">GAS</button>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button id="cameraBtn">CAMERA</button>
+    <button id="exitBtn">EXIT CAR</button>
+  </div>
+</div>
+
+<div id="pauseMenu" class="screen hidden">
+  <div class="panel">
+    <h2>GAME PAUSED</h2>
+    <button id="resumeBtn" class="primary">RESUME</button>
+    <button id="homeBtn">MAIN MENU</button>
+  </div>
+</div>
+
+<div id="garageMenu" class="screen hidden">
+  <div class="panel">
+    <h2>MY GARAGE</h2>
+    <p>Select your car</p>
+    <button data-car="blue">BLUE SPORTS CAR</button>
+    <button data-car="red">RED SPORTS CAR</button>
+    <button data-car="black">BLACK SPORTS CAR</button>
+    <button id="closeGarageBtn" class="primary">DONE</button>
+  </div>
+</div>
+
+<div id="characterMenu" class="screen hidden">
+  <div class="panel">
+    <h2>CHARACTER ROOM</h2>
+    <p>Choose outfit</p>
+    <button data-outfit="blue">BLUE OUTFIT</button>
+    <button data-outfit="black">BLACK OUTFIT</button>
+    <button data-outfit="red">RED OUTFIT</button>
+    <button id="closeCharacterBtn" class="primary">DONE</button>
+  </div>
+</div>
+
+<div id="settingsMenu" class="screen hidden">
+  <div class="panel">
+    <h2>SETTINGS</h2>
+    <label>Graphics
+      <select id="quality">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+    </label>
+    <button id="closeSettingsBtn" class="primary">DONE</button>
+  </div>
+</div>
+
+<div id="notification"></div>
+
+<script type="module" src="./game.js"></script>
+</body>
+</html>
